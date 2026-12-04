@@ -1,0 +1,15 @@
+---
+layout: archive
+title: Publications
+permalink: /publications/
+author_profile: true
+---
+{% assign publications = site.publications | sort: "date" | reverse %}
+{% for paper in publications %}
+  <article class="archive__item">
+    <h2 class="archive__item-title"><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h2>
+    <p><strong>{{ paper.venue | escape }} · {{ paper.date | date: "%Y" }}</strong><br>
+      {{ paper.authors | escape }}</p>
+    <p>{{ paper.excerpt | escape }} <a href="{{ paper.recordurl }}">Publication record</a></p>
+  </article>
+{% endfor %}
