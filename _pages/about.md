@@ -8,6 +8,8 @@ I work on information retrieval and natural language processing, with a focus on
 
 My doctoral research at Université Paris-Saclay was supervised by Benjamin Piwowarski and Pablo Piantanida, in collaboration with ISIR, Mila and Air Liquide R&D.
 
+[Education and professional experience]({{ '/cv/' | relative_url }}) · [LinkedIn](https://www.linkedin.com/in/arthur-satouf/)
+
 ## Selected publications
 
 - [STORM]({{ '/publication/storm/' | relative_url }}) · EMNLP 2026
